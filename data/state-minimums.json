@@ -1,0 +1,917 @@
+{
+ "data_version": "2026.5.1",
+ "checked": "2026-12-02",
+ "states": {
+  "AL": {
+   "name": "Alabama",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Alabama Department of Revenue",
+   "source_url": "https://www.revenue.alabama.gov/tax-types/mandatory-liability-insurance/"
+  },
+  "AK": {
+   "name": "Alaska",
+   "mandatory": true,
+   "shorthand": "50/100/25",
+   "bi_person": 50000,
+   "bi_accident": 100000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Alaska Division of Motor Vehicles",
+   "source_url": "https://dmv.alaska.gov/vehicle-services/mandatory-insurance"
+  },
+  "AZ": {
+   "name": "Arizona",
+   "mandatory": true,
+   "shorthand": "25/50/15",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 15000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Arizona Department of Transportation",
+   "source_url": "https://azdot.gov/mvd/services/vehicle-services/vehicle-insurance-information"
+  },
+  "AR": {
+   "name": "Arkansas",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Arkansas Insurance Department",
+   "source_url": "https://insurance.arkansas.gov/documents/automobile-insurance-brochure/"
+  },
+  "CA": {
+   "name": "California",
+   "mandatory": true,
+   "shorthand": "30/60/15",
+   "bi_person": 30000,
+   "bi_accident": 60000,
+   "pd": 15000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "Raised on January 1, 2025. Before that the minimum was 15/30/5.",
+   "source_name": "California Department of Motor Vehicles",
+   "source_url": "https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/"
+  },
+  "CO": {
+   "name": "Colorado",
+   "mandatory": true,
+   "shorthand": "25/50/15",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 15000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Colorado Division of Insurance",
+   "source_url": "https://doi.colorado.gov/insurance-products/auto-insurance"
+  },
+  "CT": {
+   "name": "Connecticut",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Connecticut Insurance Department",
+   "source_url": "https://portal.ct.gov/cid/knowledge-base/articles/what-is-auto-insurance"
+  },
+  "DE": {
+   "name": "Delaware",
+   "mandatory": true,
+   "shorthand": "25/50/10",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 10000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$15,000 per person / $30,000 per crash"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "Not Used",
+   "note": "",
+   "source_name": "Delaware Division of Motor Vehicles",
+   "source_url": "https://dmv.de.gov/VehicleServices/registration/index.shtml?dc=ve_reg_insurance"
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "mandatory": true,
+   "shorthand": "25/50/10",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 10000,
+   "also": [
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    },
+    {
+     "name": "Uninsured motorist property damage",
+     "amount": "$5,000"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "DC Department of Motor Vehicles",
+   "source_url": "https://dmv.dc.gov/service/vehicle-insurance"
+  },
+  "FL": {
+   "name": "Florida",
+   "mandatory": true,
+   "shorthand": "0/0/10",
+   "bi_person": 0,
+   "bi_accident": 0,
+   "pd": 10000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$10,000"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "SR-22 and FR-44",
+   "note": "",
+   "source_name": "Florida Highway Safety and Motor Vehicles",
+   "source_url": "https://www.flhsmv.gov/insurance/"
+  },
+  "GA": {
+   "name": "Georgia",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Georgia Office of Commissioner of Insurance",
+   "source_url": "https://oci.georgia.gov/insurance-resources/auto"
+  },
+  "HI": {
+   "name": "Hawaii",
+   "mandatory": true,
+   "shorthand": "40/80/20",
+   "bi_person": 40000,
+   "bi_accident": 80000,
+   "pd": 20000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$10,000 per person"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "SR-22",
+   "note": "Raised from 20/40/10 for policies that start or renew on or after January 1, 2026.",
+   "source_name": "Hawaii Insurance Division",
+   "source_url": "https://cca.hawaii.gov/ins/files/2023/05/Auto-Minimum-Limits-FAQs.pdf"
+  },
+  "ID": {
+   "name": "Idaho",
+   "mandatory": true,
+   "shorthand": "25/50/15",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 15000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Idaho Department of Insurance",
+   "source_url": "https://doi.idaho.gov/consumers/auto-insurance/required-auto-coverage/"
+  },
+  "IL": {
+   "name": "Illinois",
+   "mandatory": true,
+   "shorthand": "25/50/20",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 20000,
+   "also": [
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Illinois Department of Insurance",
+   "source_url": "https://idoi.illinois.gov/consumers/consumerinsurance/auto-insurance-shopping-guide.html"
+  },
+  "IN": {
+   "name": "Indiana",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Indiana Bureau of Motor Vehicles",
+   "source_url": "https://www.in.gov/bmv/licenses-permits-ids/suspension-and-reinstatement/proof-of-financial-responsibility"
+  },
+  "IA": {
+   "name": "Iowa",
+   "mandatory": true,
+   "shorthand": "20/40/15",
+   "bi_person": 20000,
+   "bi_accident": 40000,
+   "pd": 15000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Iowa Insurance Division",
+   "source_url": "https://iid.iowa.gov/consumers/insurance/auto"
+  },
+  "KS": {
+   "name": "Kansas",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$4,500 per person for medical bills"
+    },
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Kansas Department of Insurance",
+   "source_url": "https://insurance.ks.gov/documents/department/publications/auto-shoppers-guide.pdf"
+  },
+  "KY": {
+   "name": "Kentucky",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "up to $10,000 per person"
+    }
+   ],
+   "fault": "Choice no-fault",
+   "sr22": "Not Used",
+   "note": "PIP comes with every policy unless the driver rejects no-fault in writing.",
+   "source_name": "Kentucky Transportation Cabinet",
+   "source_url": "https://drive.ky.gov/Vehicles/Pages/Mandatory-Insurance.aspx"
+  },
+  "LA": {
+   "name": "Louisiana",
+   "mandatory": true,
+   "shorthand": "15/30/25",
+   "bi_person": 15000,
+   "bi_accident": 30000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Louisiana Department of Insurance",
+   "source_url": "https://www.ldi.la.gov/docs/default-source/documents/publicaffairs/consumerpublications/consumer's-guide-to-auto-insurance.pdf"
+  },
+  "ME": {
+   "name": "Maine",
+   "mandatory": true,
+   "shorthand": "50/100/25",
+   "bi_person": 50000,
+   "bi_accident": 100000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$50,000 per person / $100,000 per crash"
+    },
+    {
+     "name": "Medical payments coverage",
+     "amount": "$2,000 per person"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Maine Bureau of Insurance",
+   "source_url": "https://www.maine.gov/pfr/insurance/consumers/auto-insurance/insurance-required-by-law"
+  },
+  "MD": {
+   "name": "Maryland",
+   "mandatory": true,
+   "shorthand": "30/60/15",
+   "bi_person": 30000,
+   "bi_accident": 60000,
+   "pd": 15000,
+   "also": [
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$30,000 per person / $60,000 per crash, plus $15,000 for property damage"
+    },
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$2,500"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "PIP can be waived in writing.",
+   "source_name": "Maryland Motor Vehicle Administration",
+   "source_url": "https://mva.maryland.gov/title-registration/auto-insurance-requirements"
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "mandatory": true,
+   "shorthand": "25/50/30",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 30000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$8,000 per person"
+    },
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "SR-22",
+   "note": "Raised on July 1, 2025. Before that the minimum was 20/40/5.",
+   "source_name": "Massachusetts Division of Insurance",
+   "source_url": "https://www.mass.gov/info-details/basics-of-auto-insurance"
+  },
+  "MI": {
+   "name": "Michigan",
+   "mandatory": true,
+   "shorthand": "50/100/10",
+   "bi_person": 50000,
+   "bi_accident": 100000,
+   "pd": 10000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "you choose the medical limit"
+    },
+    {
+     "name": "Property protection insurance",
+     "amount": "up to $1 million"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "SR-22",
+   "note": "If a driver does not choose a limit, a policy defaults to $250,000 / $500,000 for injuries. The $10,000 property damage limit applies outside Michigan.",
+   "source_name": "Michigan Department of Insurance and Financial Services",
+   "source_url": "https://www.michigan.gov/autoinsurance/frequently-asked-questions"
+  },
+  "MN": {
+   "name": "Minnesota",
+   "mandatory": true,
+   "shorthand": "30/60/10",
+   "bi_person": 30000,
+   "bi_accident": 60000,
+   "pd": 10000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$40,000 per person"
+    },
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash for each"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "Not Used",
+   "note": "",
+   "source_name": "Minnesota Department of Commerce",
+   "source_url": "https://mn.gov/commerce-stat/pdfs/auto-insurance-guide.pdf"
+  },
+  "MS": {
+   "name": "Mississippi",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Mississippi Insurance Department",
+   "source_url": "https://www.mid.ms.gov/mississippi-insurance-department/consumers/auto-insurance/"
+  },
+  "MO": {
+   "name": "Missouri",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Missouri Department of Revenue",
+   "source_url": "https://dor.mo.gov/driver-license/insurance/"
+  },
+  "MT": {
+   "name": "Montana",
+   "mandatory": true,
+   "shorthand": "25/50/20",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 20000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Montana Code Annotated 61-6-103",
+   "source_url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0010/section_0030/0610-0060-0010-0030.html"
+  },
+  "NE": {
+   "name": "Nebraska",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Nebraska Department of Insurance",
+   "source_url": "https://doi.nebraska.gov/important-auto-insurance-and-types-coverage"
+  },
+  "NV": {
+   "name": "Nevada",
+   "mandatory": true,
+   "shorthand": "25/50/20",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 20000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Nevada Division of Insurance",
+   "source_url": "https://doi.nv.gov/Consumers/Automobile-Insurance/"
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "mandatory": false,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Medical payments coverage",
+     "amount": "$1,000"
+    },
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "the same limits as your liability coverage"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "New Hampshire does not require most drivers to buy insurance. These limits apply when a policy is bought.",
+   "source_name": "New Hampshire Insurance Department",
+   "source_url": "https://mm.nh.gov/files/uploads/nhid/documents/nh-auto-guide.pdf"
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "mandatory": true,
+   "shorthand": "35/70/25",
+   "bi_person": 35000,
+   "bi_accident": 70000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "at least $15,000 per person"
+    },
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$35,000 per person / $70,000 per crash, plus $25,000 for property damage"
+    }
+   ],
+   "fault": "Choice no-fault",
+   "sr22": "SR-22",
+   "note": "Standard Policy minimums rose on January 1, 2026. Bodily injury went from 25/50 to 35/70. These are Standard Policy minimums; a Basic Policy with lower limits is also sold.",
+   "source_name": "New Jersey Department of Banking and Insurance",
+   "source_url": "https://www.nj.gov/dobi/division_consumers/pdf/autoguide2026.pdf"
+  },
+  "NM": {
+   "name": "New Mexico",
+   "mandatory": true,
+   "shorthand": "25/50/10",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 10000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "Not Used",
+   "note": "",
+   "source_name": "New Mexico Motor Vehicle Division",
+   "source_url": "https://www.mvd.newmexico.gov/vehicles/insurance/"
+  },
+  "NY": {
+   "name": "New York",
+   "mandatory": true,
+   "shorthand": "25/50/10",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 10000,
+   "also": [
+    {
+     "name": "No-fault coverage (PIP)",
+     "amount": "$50,000 per person"
+    },
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "Not Used",
+   "note": "If someone is killed, the limits are $50,000 for one person and $100,000 per crash.",
+   "source_name": "New York Department of Motor Vehicles",
+   "source_url": "https://dmv.ny.gov/insurance/insurance-requirements"
+  },
+  "NC": {
+   "name": "North Carolina",
+   "mandatory": true,
+   "shorthand": "50/100/50",
+   "bi_person": 50000,
+   "bi_accident": 100000,
+   "pd": 50000,
+   "also": [
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "the same limits as your liability coverage"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "Not Used",
+   "note": "Raised on July 1, 2025. Before that the minimum was 30/60/25.",
+   "source_name": "North Carolina Division of Motor Vehicles",
+   "source_url": "https://www.ncdot.gov/dmv/title-registration/insurance-requirements/Pages/default.aspx"
+  },
+  "ND": {
+   "name": "North Dakota",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Basic no-fault coverage (PIP)",
+     "amount": "$30,000 per person"
+    },
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "North Dakota Insurance Department",
+   "source_url": "https://www.insurance.nd.gov/consumers/insurance/auto"
+  },
+  "OH": {
+   "name": "Ohio",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Ohio Bureau of Motor Vehicles",
+   "source_url": "https://www.bmv.ohio.gov/dl-mandatory-insurance.aspx"
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "Not Used",
+   "note": "",
+   "source_name": "Oklahoma Insurance Department",
+   "source_url": "https://www.oid.ok.gov/faqs/"
+  },
+  "OR": {
+   "name": "Oregon",
+   "mandatory": true,
+   "shorthand": "25/50/20",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 20000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$15,000 per person"
+    },
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Oregon Driver and Motor Vehicle Services",
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/driverid/insurance.aspx"
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "mandatory": true,
+   "shorthand": "15/30/5",
+   "bi_person": 15000,
+   "bi_accident": 30000,
+   "pd": 5000,
+   "also": [
+    {
+     "name": "Medical benefits",
+     "amount": "$5,000"
+    }
+   ],
+   "fault": "Choice no-fault",
+   "sr22": "Not Used",
+   "note": "",
+   "source_name": "Pennsylvania Insurance Department",
+   "source_url": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/auto-insurance"
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Rhode Island General Laws 31-47-2",
+   "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-47/31-47-2.htm"
+  },
+  "SC": {
+   "name": "South Carolina",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash, plus $25,000 for property damage"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "South Carolina Department of Insurance",
+   "source_url": "https://www.doi.sc.gov/FAQ.aspx?QID=314"
+  },
+  "SD": {
+   "name": "South Dakota",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "South Dakota Codified Laws 32-35-70",
+   "source_url": "https://sdlegislature.gov/Statutes/32-35-70"
+  },
+  "TN": {
+   "name": "Tennessee",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Tennessee Department of Revenue",
+   "source_url": "https://www.tn.gov/revenue/title-and-registration/drive-insured-tennessee/why-you-should-have-insurance.html"
+  },
+  "TX": {
+   "name": "Texas",
+   "mandatory": true,
+   "shorthand": "30/60/25",
+   "bi_person": 30000,
+   "bi_accident": 60000,
+   "pd": 25000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Texas Department of Insurance",
+   "source_url": "https://www.tdi.texas.gov/pubs/consumer/cb020.html"
+  },
+  "UT": {
+   "name": "Utah",
+   "mandatory": true,
+   "shorthand": "30/65/25",
+   "bi_person": 30000,
+   "bi_accident": 65000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Personal injury protection (PIP)",
+     "amount": "$3,000 per person"
+    }
+   ],
+   "fault": "No-fault",
+   "sr22": "SR-22",
+   "note": "Raised on January 1, 2025. Before that the minimum was 25/65/15.",
+   "source_name": "Utah Code 31A-22-304",
+   "source_url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S304_2023050320230503.pdf"
+  },
+  "VT": {
+   "name": "Vermont",
+   "mandatory": true,
+   "shorthand": "25/50/10",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 10000,
+   "also": [
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "$50,000 per person / $100,000 per crash"
+    },
+    {
+     "name": "Uninsured motorist property damage",
+     "amount": "$10,000"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Vermont Department of Financial Regulation",
+   "source_url": "https://dfr.vermont.gov/consumers/explore-insurance/auto"
+  },
+  "VA": {
+   "name": "Virginia",
+   "mandatory": true,
+   "shorthand": "50/100/25",
+   "bi_person": 50000,
+   "bi_accident": 100000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Uninsured and underinsured motorist coverage",
+     "amount": "the same limits as your liability coverage"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22 and FR-44",
+   "note": "Raised on January 1, 2025, from 30/60/20. Since July 2024, drivers can no longer pay a fee to skip insurance.",
+   "source_name": "Virginia Department of Motor Vehicles",
+   "source_url": "https://www.dmv.virginia.gov/vehicles/insurance-requirements"
+  },
+  "WA": {
+   "name": "Washington",
+   "mandatory": true,
+   "shorthand": "25/50/10",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 10000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Washington State Department of Licensing",
+   "source_url": "https://dol.wa.gov/driver-licenses-and-permits/mandatory-insurance"
+  },
+  "WV": {
+   "name": "West Virginia",
+   "mandatory": true,
+   "shorthand": "25/50/25",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 25000,
+   "also": [
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash, plus $25,000 for property damage"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "West Virginia Division of Motor Vehicles",
+   "source_url": "https://dmv.wv.gov/consumer-insurance-information"
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "mandatory": true,
+   "shorthand": "25/50/10",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 10000,
+   "also": [
+    {
+     "name": "Uninsured motorist coverage",
+     "amount": "$25,000 per person / $50,000 per crash"
+    }
+   ],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Wisconsin Office of the Commissioner of Insurance",
+   "source_url": "https://oci.wi.gov/Pages/Consumers/PI-233.aspx"
+  },
+  "WY": {
+   "name": "Wyoming",
+   "mandatory": true,
+   "shorthand": "25/50/20",
+   "bi_person": 25000,
+   "bi_accident": 50000,
+   "pd": 20000,
+   "also": [],
+   "fault": "At-fault",
+   "sr22": "SR-22",
+   "note": "",
+   "source_name": "Wyoming Department of Transportation",
+   "source_url": "https://www.dot.state.wy.us/home/driver_license_records/suspensionsignition-interlock/Frequently%20Asked%20Questions.html"
+  }
+ }
+}
