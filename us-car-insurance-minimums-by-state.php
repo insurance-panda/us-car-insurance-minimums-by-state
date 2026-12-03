@@ -203,7 +203,7 @@ function uscim_render_table( $atts ) {
 	$sources = uscim_truthy( $atts['sources'] );
 	$caption = '' !== trim( $atts['caption'] ) ? $atts['caption'] : __( 'Minimum car insurance required by state', 'us-car-insurance-minimums-by-state' );
 
-	$html  = '<div class="uscim-wrap"><div class="uscim-scroll"><table class="uscim-table">';
+	$html  = '<div class="uscim-wrap' . ( $sources ? ' uscim-has-sources' : '' ) . '"><div class="uscim-scroll" role="region" tabindex="0" aria-label="' . esc_attr( $caption ) . '"><table class="uscim-table">';
 	$html .= '<caption>' . esc_html( $caption ) . '</caption><thead><tr>';
 	$html .= '<th scope="col">' . esc_html__( 'State', 'us-car-insurance-minimums-by-state' ) . '</th>';
 	$html .= '<th scope="col">' . esc_html__( 'Minimum liability', 'us-car-insurance-minimums-by-state' ) . '</th>';
