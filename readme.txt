@@ -1,4 +1,4 @@
-=== US Car Insurance Minimums by State ===
+=== Insurance Panda: Car Insurance Minimums by State ===
 Contributors: insurancepanda
 Tags: insurance, car insurance, auto insurance, table, block
 Requires at least: 6.1

@@ -1,4 +1,4 @@
-# US Car Insurance Minimums by State (WordPress plugin)
+# Insurance Panda: Car Insurance Minimums by State (WordPress plugin)
 
 Show the minimum car insurance each U.S. state requires on a WordPress site, as a table of all 50 states and Washington, D.C. or as a card for one state.
 
