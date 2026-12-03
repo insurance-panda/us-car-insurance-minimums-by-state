@@ -1,0 +1,13 @@
+.uscim-wrap{margin:1.5em 0}
+.uscim-scroll{overflow-x:auto}
+.uscim-table{width:100%;border-collapse:collapse;font-size:.95em;line-height:1.4}
+.uscim-table caption{text-align:left;font-weight:700;padding:0 0 .5em}
+.uscim-table th,.uscim-table td{border:1px solid currentColor;border-color:rgba(128,128,128,.45);padding:.5em .65em;text-align:left;vertical-align:top}
+.uscim-table thead th{background:rgba(128,128,128,.14)}
+.uscim-table tbody th{font-weight:600;white-space:nowrap}
+.uscim-small{font-size:.88em;opacity:.85}
+.uscim-key,.uscim-foot{font-size:.85em;opacity:.85;margin:.5em 0 0}
+.uscim-card{border:1px solid rgba(128,128,128,.45);border-radius:8px;padding:1em 1.25em}
+.uscim-card .uscim-title{margin:0 0 .5em}
+.uscim-list{margin:0 0 .6em;padding-left:1.2em}
+.uscim-row{margin:.35em 0}
