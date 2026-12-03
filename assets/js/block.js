@@ -1,7 +1,7 @@
 ( function ( blocks, element, components, blockEditor, ServerSideRender, i18n ) {
 	var el = element.createElement;
 	var __ = i18n.__;
-	var domain = 'us-car-insurance-minimums-by-state';
+	var domain = 'insurance-panda-car-insurance-minimums-by-state';
 
 	blocks.registerBlockType( 'uscim/minimums', {
 		title: __( 'State Car Insurance Minimums', domain ),
