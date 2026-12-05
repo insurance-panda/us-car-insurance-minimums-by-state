@@ -88,6 +88,7 @@ New Hampshire does not require most drivers to buy insurance, so its limits appl
 
 1. The table of all states, with links to official sources turned on.
 2. A card for one state.
+3. The block settings in the editor, with the new "In force since" toggle.
 
 == Changelog ==
 
