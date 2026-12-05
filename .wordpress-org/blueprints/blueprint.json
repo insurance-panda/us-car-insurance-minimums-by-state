@@ -1,0 +1,25 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "insurance-panda-car-insurance-minimums-by-state"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire '/wordpress/wp-load.php';\n$blocks = array(\n\t'<!-- wp:paragraph --><p>This page was made for the plugin preview. Everything below comes from the State Car Insurance Minimums block or its shortcode. Click Edit Page in the toolbar to change the settings, or add the block to a new page.</p><!-- /wp:paragraph -->',\n\t'<!-- wp:heading --><h2 class=\"wp-block-heading\">One state as a card</h2><!-- /wp:heading -->',\n\t'<!-- wp:uscim/minimums {\"display\":\"card\",\"state\":\"TX\",\"sources\":true,\"since\":true} /-->',\n\t'<!-- wp:heading --><h2 class=\"wp-block-heading\">A few states with the shortcode</h2><!-- /wp:heading -->',\n\t'<!-- wp:shortcode -->[state_car_insurance_minimums states=\"CA,FL,NY,WA\"]<!-- /wp:shortcode -->',\n\t'<!-- wp:group {\"align\":\"wide\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group alignwide\"><!-- wp:heading --><h2 class=\"wp-block-heading\">All 50 states and D.C. as a table</h2><!-- /wp:heading -->',\n\t'<!-- wp:uscim/minimums {\"since\":true} /--></div><!-- /wp:group -->',\n);\n$id = wp_insert_post(\n\twp_slash(\n\t\tarray(\n\t\t\t'post_type'    => 'page',\n\t\t\t'post_status'  => 'publish',\n\t\t\t'post_title'   => 'Car insurance minimums by state',\n\t\t\t'post_name'    => 'car-insurance-minimums-demo',\n\t\t\t'post_content' => implode( \"\\n\\n\", $blocks ),\n\t\t)\n\t)\n);\nupdate_option( 'show_on_front', 'page' );\nupdate_option( 'page_on_front', $id );"
+    }
+  ]
+}
