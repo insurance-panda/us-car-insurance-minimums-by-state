@@ -2,10 +2,11 @@
 .uscim-scroll{overflow-x:auto}
 .uscim-table{width:100%;min-width:30em;border-collapse:collapse;font-size:.85em;line-height:1.4}
 .uscim-has-sources .uscim-table{min-width:46em}
-.uscim-has-since .uscim-table{min-width:37em}
-.uscim-has-sources.uscim-has-since .uscim-table{min-width:53em}
+.uscim-has-since .uscim-table{min-width:33em}
+.uscim-has-sources.uscim-has-since .uscim-table{min-width:50em}
 .uscim-table thead th:nth-child(3){width:30%}
 .uscim-table .uscim-small{white-space:nowrap}
+.uscim-table .uscim-since .uscim-small{white-space:normal}
 .uscim-table caption{text-align:left;font-weight:700;padding:0 0 .5em}
 .uscim-table th,.uscim-table td{border:1px solid currentColor;border-color:rgba(128,128,128,.45);padding:.5em .65em;text-align:left;vertical-align:top}
 .uscim-table thead th{background:rgba(128,128,128,.14)}
