@@ -263,7 +263,7 @@ function uscim_render_table( $atts ) {
 		$html .= '</td><td>' . uscim_also_html( $s ) . '</td><td>' . esc_html( uscim_fault_label( $s['fault'] ) ) . '</td>';
 		if ( $since ) {
 			list( $since_text, $since_unsure ) = uscim_since_text( $s );
-			$html                             .= '<td>' . esc_html( $since_text );
+			$html                             .= '<td class="uscim-since">' . esc_html( $since_text );
 			if ( $since_unsure ) {
 				$html .= '<br><span class="uscim-small">' . esc_html__( 'Exact year not confirmed', 'insurance-panda-car-insurance-minimums-by-state' ) . '</span>';
 			}
