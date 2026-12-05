@@ -51,6 +51,17 @@
 					__nextHasNoMarginBottom: true,
 				} )
 			);
+			controls.push(
+				el( components.ToggleControl, {
+					key: 'since',
+					label: __( 'Show the year the limits took effect', domain ),
+					checked: !! attrs.since,
+					onChange: function ( value ) {
+						props.setAttributes( { since: value } );
+					},
+					__nextHasNoMarginBottom: true,
+				} )
+			);
 			return el(
 				'div',
 				blockEditor.useBlockProps(),
