@@ -1,5 +1,5 @@
 {
- "data_version": "2026.5.1",
+ "data_version": "2026.6.0",
  "checked": "2026-12-02",
  "states": {
   "AL": {
@@ -14,7 +14,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Alabama Department of Revenue",
-   "source_url": "https://www.revenue.alabama.gov/tax-types/mandatory-liability-insurance/"
+   "source_url": "https://www.revenue.alabama.gov/tax-types/mandatory-liability-insurance/",
+   "since_low": 2008,
+   "since_high": 2008,
+   "since_kind": "exact"
   },
   "AK": {
    "name": "Alaska",
@@ -28,7 +31,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Alaska Division of Motor Vehicles",
-   "source_url": "https://dmv.alaska.gov/vehicle-services/mandatory-insurance"
+   "source_url": "https://dmv.alaska.gov/vehicle-services/mandatory-insurance",
+   "since_low": 1985,
+   "since_high": 1985,
+   "since_kind": "exact"
   },
   "AZ": {
    "name": "Arizona",
@@ -42,7 +48,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Arizona Department of Transportation",
-   "source_url": "https://azdot.gov/mvd/services/vehicle-services/vehicle-insurance-information"
+   "source_url": "https://azdot.gov/mvd/services/vehicle-services/vehicle-insurance-information",
+   "since_low": 2020,
+   "since_high": 2020,
+   "since_kind": "exact"
   },
   "AR": {
    "name": "Arkansas",
@@ -56,7 +65,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Arkansas Insurance Department",
-   "source_url": "https://insurance.arkansas.gov/documents/automobile-insurance-brochure/"
+   "source_url": "https://insurance.arkansas.gov/documents/automobile-insurance-brochure/",
+   "since_low": 1995,
+   "since_high": 2006,
+   "since_kind": "range"
   },
   "CA": {
    "name": "California",
@@ -70,7 +82,10 @@
    "sr22": "SR-22",
    "note": "Raised on January 1, 2025. Before that the minimum was 15/30/5.",
    "source_name": "California Department of Motor Vehicles",
-   "source_url": "https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/"
+   "source_url": "https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/",
+   "since_low": 2025,
+   "since_high": 2025,
+   "since_kind": "exact"
   },
   "CO": {
    "name": "Colorado",
@@ -84,7 +99,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Colorado Division of Insurance",
-   "source_url": "https://doi.colorado.gov/insurance-products/auto-insurance"
+   "source_url": "https://doi.colorado.gov/insurance-products/auto-insurance",
+   "since_low": 1980,
+   "since_high": 1995,
+   "since_kind": "range"
   },
   "CT": {
    "name": "Connecticut",
@@ -103,7 +121,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Connecticut Insurance Department",
-   "source_url": "https://portal.ct.gov/cid/knowledge-base/articles/what-is-auto-insurance"
+   "source_url": "https://portal.ct.gov/cid/knowledge-base/articles/what-is-auto-insurance",
+   "since_low": 2018,
+   "since_high": 2018,
+   "since_kind": "exact"
   },
   "DE": {
    "name": "Delaware",
@@ -122,7 +143,10 @@
    "sr22": "Not Used",
    "note": "",
    "source_name": "Delaware Division of Motor Vehicles",
-   "source_url": "https://dmv.de.gov/VehicleServices/registration/index.shtml?dc=ve_reg_insurance"
+   "source_url": "https://dmv.de.gov/VehicleServices/registration/index.shtml?dc=ve_reg_insurance",
+   "since_low": 2017,
+   "since_high": 2017,
+   "since_kind": "exact"
   },
   "DC": {
    "name": "District of Columbia",
@@ -145,7 +169,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "DC Department of Motor Vehicles",
-   "source_url": "https://dmv.dc.gov/service/vehicle-insurance"
+   "source_url": "https://dmv.dc.gov/service/vehicle-insurance",
+   "since_low": 1982,
+   "since_high": 1987,
+   "since_kind": "range"
   },
   "FL": {
    "name": "Florida",
@@ -164,7 +191,10 @@
    "sr22": "SR-22 and FR-44",
    "note": "",
    "source_name": "Florida Highway Safety and Motor Vehicles",
-   "source_url": "https://www.flhsmv.gov/insurance/"
+   "source_url": "https://www.flhsmv.gov/insurance/",
+   "since_low": 1988,
+   "since_high": 1989,
+   "since_kind": "range"
   },
   "GA": {
    "name": "Georgia",
@@ -178,7 +208,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Georgia Office of Commissioner of Insurance",
-   "source_url": "https://oci.georgia.gov/insurance-resources/auto"
+   "source_url": "https://oci.georgia.gov/insurance-resources/auto",
+   "since_low": 2001,
+   "since_high": 2001,
+   "since_kind": "exact"
   },
   "HI": {
    "name": "Hawaii",
@@ -197,7 +230,10 @@
    "sr22": "SR-22",
    "note": "Raised from 20/40/10 for policies that start or renew on or after January 1, 2026.",
    "source_name": "Hawaii Insurance Division",
-   "source_url": "https://cca.hawaii.gov/ins/files/2023/05/Auto-Minimum-Limits-FAQs.pdf"
+   "source_url": "https://cca.hawaii.gov/ins/files/2023/05/Auto-Minimum-Limits-FAQs.pdf",
+   "since_low": 2026,
+   "since_high": 2026,
+   "since_kind": "exact"
   },
   "ID": {
    "name": "Idaho",
@@ -211,7 +247,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Idaho Department of Insurance",
-   "source_url": "https://doi.idaho.gov/consumers/auto-insurance/required-auto-coverage/"
+   "source_url": "https://doi.idaho.gov/consumers/auto-insurance/required-auto-coverage/",
+   "since_low": 1983,
+   "since_high": 1983,
+   "since_kind": "exact"
   },
   "IL": {
    "name": "Illinois",
@@ -230,7 +269,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Illinois Department of Insurance",
-   "source_url": "https://idoi.illinois.gov/consumers/consumerinsurance/auto-insurance-shopping-guide.html"
+   "source_url": "https://idoi.illinois.gov/consumers/consumerinsurance/auto-insurance-shopping-guide.html",
+   "since_low": 2015,
+   "since_high": 2015,
+   "since_kind": "exact"
   },
   "IN": {
    "name": "Indiana",
@@ -244,7 +286,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Indiana Bureau of Motor Vehicles",
-   "source_url": "https://www.in.gov/bmv/licenses-permits-ids/suspension-and-reinstatement/proof-of-financial-responsibility"
+   "source_url": "https://www.in.gov/bmv/licenses-permits-ids/suspension-and-reinstatement/proof-of-financial-responsibility",
+   "since_low": 2017,
+   "since_high": 2017,
+   "since_kind": "exact"
   },
   "IA": {
    "name": "Iowa",
@@ -258,7 +303,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Iowa Insurance Division",
-   "source_url": "https://iid.iowa.gov/consumers/insurance/auto"
+   "source_url": "https://iid.iowa.gov/consumers/insurance/auto",
+   "since_low": 1981,
+   "since_high": 1983,
+   "since_kind": "range"
   },
   "KS": {
    "name": "Kansas",
@@ -281,7 +329,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Kansas Department of Insurance",
-   "source_url": "https://insurance.ks.gov/documents/department/publications/auto-shoppers-guide.pdf"
+   "source_url": "https://insurance.ks.gov/documents/department/publications/auto-shoppers-guide.pdf",
+   "since_low": 2017,
+   "since_high": 2017,
+   "since_kind": "exact"
   },
   "KY": {
    "name": "Kentucky",
@@ -300,7 +351,10 @@
    "sr22": "Not Used",
    "note": "PIP comes with every policy unless the driver rejects no-fault in writing.",
    "source_name": "Kentucky Transportation Cabinet",
-   "source_url": "https://drive.ky.gov/Vehicles/Pages/Mandatory-Insurance.aspx"
+   "source_url": "https://drive.ky.gov/Vehicles/Pages/Mandatory-Insurance.aspx",
+   "since_low": 2018,
+   "since_high": 2018,
+   "since_kind": "exact"
   },
   "LA": {
    "name": "Louisiana",
@@ -314,7 +368,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Louisiana Department of Insurance",
-   "source_url": "https://www.ldi.la.gov/docs/default-source/documents/publicaffairs/consumerpublications/consumer's-guide-to-auto-insurance.pdf"
+   "source_url": "https://www.ldi.la.gov/docs/default-source/documents/publicaffairs/consumerpublications/consumer's-guide-to-auto-insurance.pdf",
+   "since_low": 2010,
+   "since_high": 2010,
+   "since_kind": "exact"
   },
   "ME": {
    "name": "Maine",
@@ -337,7 +394,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Maine Bureau of Insurance",
-   "source_url": "https://www.maine.gov/pfr/insurance/consumers/auto-insurance/insurance-required-by-law"
+   "source_url": "https://www.maine.gov/pfr/insurance/consumers/auto-insurance/insurance-required-by-law",
+   "since_low": 1998,
+   "since_high": 1998,
+   "since_kind": "exact"
   },
   "MD": {
    "name": "Maryland",
@@ -360,7 +420,10 @@
    "sr22": "SR-22",
    "note": "PIP can be waived in writing.",
    "source_name": "Maryland Motor Vehicle Administration",
-   "source_url": "https://mva.maryland.gov/title-registration/auto-insurance-requirements"
+   "source_url": "https://mva.maryland.gov/title-registration/auto-insurance-requirements",
+   "since_low": 2011,
+   "since_high": 2011,
+   "since_kind": "exact"
   },
   "MA": {
    "name": "Massachusetts",
@@ -383,7 +446,10 @@
    "sr22": "SR-22",
    "note": "Raised on July 1, 2025. Before that the minimum was 20/40/5.",
    "source_name": "Massachusetts Division of Insurance",
-   "source_url": "https://www.mass.gov/info-details/basics-of-auto-insurance"
+   "source_url": "https://www.mass.gov/info-details/basics-of-auto-insurance",
+   "since_low": 2025,
+   "since_high": 2025,
+   "since_kind": "exact"
   },
   "MI": {
    "name": "Michigan",
@@ -406,7 +472,10 @@
    "sr22": "SR-22",
    "note": "If a driver does not choose a limit, a policy defaults to $250,000 / $500,000 for injuries. The $10,000 property damage limit applies outside Michigan.",
    "source_name": "Michigan Department of Insurance and Financial Services",
-   "source_url": "https://www.michigan.gov/autoinsurance/frequently-asked-questions"
+   "source_url": "https://www.michigan.gov/autoinsurance/frequently-asked-questions",
+   "since_low": 2020,
+   "since_high": 2020,
+   "since_kind": "exact"
   },
   "MN": {
    "name": "Minnesota",
@@ -429,7 +498,10 @@
    "sr22": "Not Used",
    "note": "",
    "source_name": "Minnesota Department of Commerce",
-   "source_url": "https://mn.gov/commerce-stat/pdfs/auto-insurance-guide.pdf"
+   "source_url": "https://mn.gov/commerce-stat/pdfs/auto-insurance-guide.pdf",
+   "since_low": 1985,
+   "since_high": 1985,
+   "since_kind": "exact"
   },
   "MS": {
    "name": "Mississippi",
@@ -443,7 +515,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Mississippi Insurance Department",
-   "source_url": "https://www.mid.ms.gov/mississippi-insurance-department/consumers/auto-insurance/"
+   "source_url": "https://www.mid.ms.gov/mississippi-insurance-department/consumers/auto-insurance/",
+   "since_low": 2006,
+   "since_high": 2006,
+   "since_kind": "exact"
   },
   "MO": {
    "name": "Missouri",
@@ -462,7 +537,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Missouri Department of Revenue",
-   "source_url": "https://dor.mo.gov/driver-license/insurance/"
+   "source_url": "https://dor.mo.gov/driver-license/insurance/",
+   "since_low": 2019,
+   "since_high": 2019,
+   "since_kind": "exact"
   },
   "MT": {
    "name": "Montana",
@@ -476,7 +554,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Montana Code Annotated 61-6-103",
-   "source_url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0010/section_0030/0610-0060-0010-0030.html"
+   "source_url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0010/section_0030/0610-0060-0010-0030.html",
+   "since_low": 2016,
+   "since_high": 2016,
+   "since_kind": "exact"
   },
   "NE": {
    "name": "Nebraska",
@@ -495,7 +576,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Nebraska Department of Insurance",
-   "source_url": "https://doi.nebraska.gov/important-auto-insurance-and-types-coverage"
+   "source_url": "https://doi.nebraska.gov/important-auto-insurance-and-types-coverage",
+   "since_low": 1984,
+   "since_high": 1984,
+   "since_kind": "exact"
   },
   "NV": {
    "name": "Nevada",
@@ -509,7 +593,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Nevada Division of Insurance",
-   "source_url": "https://doi.nv.gov/Consumers/Automobile-Insurance/"
+   "source_url": "https://doi.nv.gov/Consumers/Automobile-Insurance/",
+   "since_low": 2018,
+   "since_high": 2018,
+   "since_kind": "exact"
   },
   "NH": {
    "name": "New Hampshire",
@@ -532,7 +619,10 @@
    "sr22": "SR-22",
    "note": "New Hampshire does not require most drivers to buy insurance. These limits apply when a policy is bought.",
    "source_name": "New Hampshire Insurance Department",
-   "source_url": "https://mm.nh.gov/files/uploads/nhid/documents/nh-auto-guide.pdf"
+   "source_url": "https://mm.nh.gov/files/uploads/nhid/documents/nh-auto-guide.pdf",
+   "since_low": 1982,
+   "since_high": 1982,
+   "since_kind": "exact"
   },
   "NJ": {
    "name": "New Jersey",
@@ -555,7 +645,10 @@
    "sr22": "SR-22",
    "note": "Standard Policy minimums rose on January 1, 2026. Bodily injury went from 25/50 to 35/70. These are Standard Policy minimums; a Basic Policy with lower limits is also sold.",
    "source_name": "New Jersey Department of Banking and Insurance",
-   "source_url": "https://www.nj.gov/dobi/division_consumers/pdf/autoguide2026.pdf"
+   "source_url": "https://www.nj.gov/dobi/division_consumers/pdf/autoguide2026.pdf",
+   "since_low": 2026,
+   "since_high": 2026,
+   "since_kind": "exact"
   },
   "NM": {
    "name": "New Mexico",
@@ -569,7 +662,10 @@
    "sr22": "Not Used",
    "note": "",
    "source_name": "New Mexico Motor Vehicle Division",
-   "source_url": "https://www.mvd.newmexico.gov/vehicles/insurance/"
+   "source_url": "https://www.mvd.newmexico.gov/vehicles/insurance/",
+   "since_low": 1983,
+   "since_high": 1984,
+   "since_kind": "range"
   },
   "NY": {
    "name": "New York",
@@ -592,7 +688,10 @@
    "sr22": "Not Used",
    "note": "If someone is killed, the limits are $50,000 for one person and $100,000 per crash.",
    "source_name": "New York Department of Motor Vehicles",
-   "source_url": "https://dmv.ny.gov/insurance/insurance-requirements"
+   "source_url": "https://dmv.ny.gov/insurance/insurance-requirements",
+   "since_low": 1996,
+   "since_high": 1996,
+   "since_kind": "exact"
   },
   "NC": {
    "name": "North Carolina",
@@ -611,7 +710,10 @@
    "sr22": "Not Used",
    "note": "Raised on July 1, 2025. Before that the minimum was 30/60/25.",
    "source_name": "North Carolina Division of Motor Vehicles",
-   "source_url": "https://www.ncdot.gov/dmv/title-registration/insurance-requirements/Pages/default.aspx"
+   "source_url": "https://www.ncdot.gov/dmv/title-registration/insurance-requirements/Pages/default.aspx",
+   "since_low": 2025,
+   "since_high": 2025,
+   "since_kind": "exact"
   },
   "ND": {
    "name": "North Dakota",
@@ -634,7 +736,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "North Dakota Insurance Department",
-   "source_url": "https://www.insurance.nd.gov/consumers/insurance/auto"
+   "source_url": "https://www.insurance.nd.gov/consumers/insurance/auto",
+   "since_low": 1985,
+   "since_high": 1985,
+   "since_kind": "exact"
   },
   "OH": {
    "name": "Ohio",
@@ -648,7 +753,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Ohio Bureau of Motor Vehicles",
-   "source_url": "https://www.bmv.ohio.gov/dl-mandatory-insurance.aspx"
+   "source_url": "https://www.bmv.ohio.gov/dl-mandatory-insurance.aspx",
+   "since_low": 2013,
+   "since_high": 2013,
+   "since_kind": "exact"
   },
   "OK": {
    "name": "Oklahoma",
@@ -662,7 +770,10 @@
    "sr22": "Not Used",
    "note": "",
    "source_name": "Oklahoma Insurance Department",
-   "source_url": "https://www.oid.ok.gov/faqs/"
+   "source_url": "https://www.oid.ok.gov/faqs/",
+   "since_low": 2005,
+   "since_high": 2005,
+   "since_kind": "exact"
   },
   "OR": {
    "name": "Oregon",
@@ -685,7 +796,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Oregon Driver and Motor Vehicle Services",
-   "source_url": "https://www.oregon.gov/odot/dmv/pages/driverid/insurance.aspx"
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/driverid/insurance.aspx",
+   "since_low": 2010,
+   "since_high": 2010,
+   "since_kind": "exact"
   },
   "PA": {
    "name": "Pennsylvania",
@@ -704,7 +818,10 @@
    "sr22": "Not Used",
    "note": "",
    "source_name": "Pennsylvania Insurance Department",
-   "source_url": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/auto-insurance"
+   "source_url": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/auto-insurance",
+   "since_low": 1980,
+   "since_high": 1984,
+   "since_kind": "by"
   },
   "RI": {
    "name": "Rhode Island",
@@ -718,7 +835,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Rhode Island General Laws 31-47-2",
-   "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-47/31-47-2.htm"
+   "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-47/31-47-2.htm",
+   "since_low": 1988,
+   "since_high": 1991,
+   "since_kind": "range"
   },
   "SC": {
    "name": "South Carolina",
@@ -737,7 +857,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "South Carolina Department of Insurance",
-   "source_url": "https://www.doi.sc.gov/FAQ.aspx?QID=314"
+   "source_url": "https://www.doi.sc.gov/FAQ.aspx?QID=314",
+   "since_low": 2007,
+   "since_high": 2007,
+   "since_kind": "exact"
   },
   "SD": {
    "name": "South Dakota",
@@ -756,7 +879,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "South Dakota Codified Laws 32-35-70",
-   "source_url": "https://sdlegislature.gov/Statutes/32-35-70"
+   "source_url": "https://sdlegislature.gov/Statutes/32-35-70",
+   "since_low": 1985,
+   "since_high": 1985,
+   "since_kind": "exact"
   },
   "TN": {
    "name": "Tennessee",
@@ -770,7 +896,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Tennessee Department of Revenue",
-   "source_url": "https://www.tn.gov/revenue/title-and-registration/drive-insured-tennessee/why-you-should-have-insurance.html"
+   "source_url": "https://www.tn.gov/revenue/title-and-registration/drive-insured-tennessee/why-you-should-have-insurance.html",
+   "since_low": 2023,
+   "since_high": 2023,
+   "since_kind": "exact"
   },
   "TX": {
    "name": "Texas",
@@ -784,7 +913,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Texas Department of Insurance",
-   "source_url": "https://www.tdi.texas.gov/pubs/consumer/cb020.html"
+   "source_url": "https://www.tdi.texas.gov/pubs/consumer/cb020.html",
+   "since_low": 2011,
+   "since_high": 2011,
+   "since_kind": "exact"
   },
   "UT": {
    "name": "Utah",
@@ -803,7 +935,10 @@
    "sr22": "SR-22",
    "note": "Raised on January 1, 2025. Before that the minimum was 25/65/15.",
    "source_name": "Utah Code 31A-22-304",
-   "source_url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S304_2023050320230503.pdf"
+   "source_url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S304_2023050320230503.pdf",
+   "since_low": 2025,
+   "since_high": 2025,
+   "since_kind": "exact"
   },
   "VT": {
    "name": "Vermont",
@@ -826,7 +961,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Vermont Department of Financial Regulation",
-   "source_url": "https://dfr.vermont.gov/consumers/explore-insurance/auto"
+   "source_url": "https://dfr.vermont.gov/consumers/explore-insurance/auto",
+   "since_low": 1999,
+   "since_high": 1999,
+   "since_kind": "exact"
   },
   "VA": {
    "name": "Virginia",
@@ -845,7 +983,10 @@
    "sr22": "SR-22 and FR-44",
    "note": "Raised on January 1, 2025, from 30/60/20. Since July 2024, drivers can no longer pay a fee to skip insurance.",
    "source_name": "Virginia Department of Motor Vehicles",
-   "source_url": "https://www.dmv.virginia.gov/vehicles/insurance-requirements"
+   "source_url": "https://www.dmv.virginia.gov/vehicles/insurance-requirements",
+   "since_low": 2025,
+   "since_high": 2025,
+   "since_kind": "exact"
   },
   "WA": {
    "name": "Washington",
@@ -859,7 +1000,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Washington State Department of Licensing",
-   "source_url": "https://dol.wa.gov/driver-licenses-and-permits/mandatory-insurance"
+   "source_url": "https://dol.wa.gov/driver-licenses-and-permits/mandatory-insurance",
+   "since_low": 1980,
+   "since_high": 1980,
+   "since_kind": "exact"
   },
   "WV": {
    "name": "West Virginia",
@@ -878,7 +1022,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "West Virginia Division of Motor Vehicles",
-   "source_url": "https://dmv.wv.gov/consumer-insurance-information"
+   "source_url": "https://dmv.wv.gov/consumer-insurance-information",
+   "since_low": 2016,
+   "since_high": 2016,
+   "since_kind": "exact"
   },
   "WI": {
    "name": "Wisconsin",
@@ -897,7 +1044,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Wisconsin Office of the Commissioner of Insurance",
-   "source_url": "https://oci.wi.gov/Pages/Consumers/PI-233.aspx"
+   "source_url": "https://oci.wi.gov/Pages/Consumers/PI-233.aspx",
+   "since_low": 2011,
+   "since_high": 2011,
+   "since_kind": "exact"
   },
   "WY": {
    "name": "Wyoming",
@@ -911,7 +1061,10 @@
    "sr22": "SR-22",
    "note": "",
    "source_name": "Wyoming Department of Transportation",
-   "source_url": "https://www.dot.state.wy.us/home/driver_license_records/suspensionsignition-interlock/Frequently%20Asked%20Questions.html"
+   "source_url": "https://www.dot.state.wy.us/home/driver_license_records/suspensionsignition-interlock/Frequently%20Asked%20Questions.html",
+   "since_low": 1980,
+   "since_high": 1995,
+   "since_kind": "range"
   }
  }
 }
