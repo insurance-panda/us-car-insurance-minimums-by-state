@@ -3,7 +3,7 @@
  * Plugin Name:       Insurance Panda: Car Insurance Minimums by State
  * Plugin URI:        https://github.com/insurance-panda/us-car-insurance-minimums-by-state
  * Description:       Show the minimum car insurance each U.S. state requires, as a table of all 50 states and D.C. or as a card for one state. The data ships with the plugin and was checked against official state sources.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 6.1
  * Requires PHP:      7.4
  * Author:            Insurance Panda
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'USCIM_VERSION', '1.0.0' );
+define( 'USCIM_VERSION', '1.1.0' );
 define( 'USCIM_FILE', __FILE__ );
 define( 'USCIM_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -126,7 +126,7 @@ function uscim_footer_line( $credit ) {
 		$text = sprintf(
 			/* translators: 1: opening link tag, 2: closing link tag, 3: date. */
 			__( 'Data: %1$sInsurance Panda%2$s open dataset, checked against official state sources on %3$s.', 'insurance-panda-car-insurance-minimums-by-state' ),
-			'<a href="' . esc_url( 'https://www.insurancepanda.com/4662/state-by-state-auto-insurance-requirements/' ) . '">',
+			'<a href="' . esc_url( 'https://www.insurancepanda.com/' ) . '">',
 			'</a>',
 			esc_html( $date )
 		);
@@ -159,6 +159,30 @@ function uscim_also_html( $state ) {
 }
 
 /**
+ * The year a state's current liability limits took effect, as text.
+ *
+ * @param array $state One state's record.
+ * @return array{0:string,1:bool} The text, and whether the exact year is unconfirmed.
+ */
+function uscim_since_text( $state ) {
+	$low  = isset( $state['since_low'] ) ? (int) $state['since_low'] : 0;
+	$high = isset( $state['since_high'] ) ? (int) $state['since_high'] : 0;
+	$kind = isset( $state['since_kind'] ) ? $state['since_kind'] : 'exact';
+	if ( $high < 1900 ) {
+		return array( '', false );
+	}
+	if ( 'by' === $kind ) {
+		/* translators: %d: a year. */
+		return array( sprintf( __( '%d or earlier', 'insurance-panda-car-insurance-minimums-by-state' ), $high ), true );
+	}
+	if ( 'range' === $kind && $low >= 1900 && $low < $high ) {
+		/* translators: 1: first possible year, 2: last possible year. */
+		return array( sprintf( __( 'Between %1$d and %2$d', 'insurance-panda-car-insurance-minimums-by-state' ), $low, $high ), true );
+	}
+	return array( (string) $high, false );
+}
+
+/**
  * Parse a list of state codes from a shortcode attribute.
  *
  * @param string $raw Comma-separated two-letter codes.
@@ -178,7 +202,7 @@ function uscim_parse_states( $raw ) {
 /**
  * Render the table of states.
  *
- * @param array $atts Attributes: states, sources, credit, caption.
+ * @param array $atts Attributes: states, sources, since, credit, caption.
  * @return string HTML.
  */
 function uscim_render_table( $atts ) {
@@ -186,6 +210,7 @@ function uscim_render_table( $atts ) {
 		array(
 			'states'  => '',
 			'sources' => 'no',
+			'since'   => 'no',
 			'credit'  => '',
 			'caption' => '',
 		),
@@ -201,14 +226,18 @@ function uscim_render_table( $atts ) {
 	$codes   = uscim_parse_states( $atts['states'] );
 	$codes   = $codes ? $codes : array_keys( $data['states'] );
 	$sources = uscim_truthy( $atts['sources'] );
+	$since   = uscim_truthy( $atts['since'] );
 	$caption = '' !== trim( $atts['caption'] ) ? $atts['caption'] : __( 'Minimum car insurance required by state', 'insurance-panda-car-insurance-minimums-by-state' );
 
-	$html  = '<div class="uscim-wrap' . ( $sources ? ' uscim-has-sources' : '' ) . '"><div class="uscim-scroll" role="region" tabindex="0" aria-label="' . esc_attr( $caption ) . '"><table class="uscim-table">';
+	$html  = '<div class="uscim-wrap' . ( $sources ? ' uscim-has-sources' : '' ) . ( $since ? ' uscim-has-since' : '' ) . '"><div class="uscim-scroll" role="region" tabindex="0" aria-label="' . esc_attr( $caption ) . '"><table class="uscim-table">';
 	$html .= '<caption>' . esc_html( $caption ) . '</caption><thead><tr>';
 	$html .= '<th scope="col">' . esc_html__( 'State', 'insurance-panda-car-insurance-minimums-by-state' ) . '</th>';
 	$html .= '<th scope="col">' . esc_html__( 'Minimum liability', 'insurance-panda-car-insurance-minimums-by-state' ) . '</th>';
 	$html .= '<th scope="col">' . esc_html__( 'Also required', 'insurance-panda-car-insurance-minimums-by-state' ) . '</th>';
 	$html .= '<th scope="col">' . esc_html__( 'System', 'insurance-panda-car-insurance-minimums-by-state' ) . '</th>';
+	if ( $since ) {
+		$html .= '<th scope="col">' . esc_html__( 'In force since', 'insurance-panda-car-insurance-minimums-by-state' ) . '</th>';
+	}
 	if ( $sources ) {
 		$html .= '<th scope="col">' . esc_html__( 'Official source', 'insurance-panda-car-insurance-minimums-by-state' ) . '</th>';
 	}
@@ -232,6 +261,14 @@ function uscim_render_table( $atts ) {
 			$html .= '<br><span class="uscim-small">' . esc_html__( 'Applies when a policy is bought.', 'insurance-panda-car-insurance-minimums-by-state' ) . '</span>';
 		}
 		$html .= '</td><td>' . uscim_also_html( $s ) . '</td><td>' . esc_html( uscim_fault_label( $s['fault'] ) ) . '</td>';
+		if ( $since ) {
+			list( $since_text, $since_unsure ) = uscim_since_text( $s );
+			$html                             .= '<td>' . esc_html( $since_text );
+			if ( $since_unsure ) {
+				$html .= '<br><span class="uscim-small">' . esc_html__( 'Exact year not confirmed', 'insurance-panda-car-insurance-minimums-by-state' ) . '</span>';
+			}
+			$html .= '</td>';
+		}
 		if ( $sources ) {
 			$html .= '<td><a href="' . esc_url( $s['source_url'] ) . '" rel="nofollow noopener">' . esc_html( $s['source_name'] ) . '</a></td>';
 		}
@@ -239,7 +276,11 @@ function uscim_render_table( $atts ) {
 	}
 
 	$html .= '</tbody></table></div>';
-	$html .= '<p class="uscim-key">' . esc_html__( 'Liability limits are bodily injury per person / bodily injury per crash / property damage.', 'insurance-panda-car-insurance-minimums-by-state' ) . '</p>';
+	$html .= '<p class="uscim-key">' . esc_html__( 'Liability limits are bodily injury per person / bodily injury per crash / property damage.', 'insurance-panda-car-insurance-minimums-by-state' );
+	if ( $since ) {
+		$html .= ' ' . esc_html__( '"In force since" is the year the current liability limits took effect.', 'insurance-panda-car-insurance-minimums-by-state' );
+	}
+	$html .= '</p>';
 	$html .= uscim_footer_line( uscim_show_credit( $atts['credit'] ) ) . '</div>';
 	return $html;
 }
@@ -247,7 +288,7 @@ function uscim_render_table( $atts ) {
 /**
  * Render a card for one state.
  *
- * @param array $atts Attributes: state, sources, credit, heading.
+ * @param array $atts Attributes: state, sources, since, credit, heading.
  * @return string HTML.
  */
 function uscim_render_card( $atts ) {
@@ -255,6 +296,7 @@ function uscim_render_card( $atts ) {
 		array(
 			'state'   => '',
 			'sources' => 'no',
+			'since'   => 'no',
 			'credit'  => '',
 			'heading' => 'h3',
 		),
@@ -301,6 +343,16 @@ function uscim_render_card( $atts ) {
 	}
 	$html .= '<p class="uscim-row"><strong>' . esc_html__( 'Also required:', 'insurance-panda-car-insurance-minimums-by-state' ) . '</strong> ' . str_replace( '<br>', '; ', uscim_also_html( $s ) ) . '</p>';
 	$html .= '<p class="uscim-row"><strong>' . esc_html__( 'System:', 'insurance-panda-car-insurance-minimums-by-state' ) . '</strong> ' . esc_html( uscim_fault_label( $s['fault'] ) ) . '</p>';
+	if ( uscim_truthy( $atts['since'] ) ) {
+		list( $since_text, $since_unsure ) = uscim_since_text( $s );
+		if ( '' !== $since_text ) {
+			$html .= '<p class="uscim-row"><strong>' . esc_html__( 'In force since:', 'insurance-panda-car-insurance-minimums-by-state' ) . '</strong> ' . esc_html( $since_text );
+			if ( $since_unsure ) {
+				$html .= ' <span class="uscim-small">(' . esc_html__( 'exact year not confirmed', 'insurance-panda-car-insurance-minimums-by-state' ) . ')</span>';
+			}
+			$html .= '</p>';
+		}
+	}
 	if ( ! empty( $s['note'] ) ) {
 		$html .= '<p class="uscim-row uscim-small">' . esc_html( $s['note'] ) . '</p>';
 	}
@@ -362,6 +414,10 @@ function uscim_init() {
 					'type'    => 'boolean',
 					'default' => false,
 				),
+				'since'   => array(
+					'type'    => 'boolean',
+					'default' => false,
+				),
 			),
 			'supports'              => array( 'html' => false ),
 			'render_callback'       => 'uscim_render_block',
@@ -378,15 +434,22 @@ add_action( 'init', 'uscim_init' );
  */
 function uscim_render_block( $attributes ) {
 	$sources = ! empty( $attributes['sources'] ) ? 'yes' : 'no';
+	$since   = ! empty( $attributes['since'] ) ? 'yes' : 'no';
 	if ( isset( $attributes['display'] ) && 'card' === $attributes['display'] ) {
 		return uscim_render_card(
 			array(
 				'state'   => isset( $attributes['state'] ) ? $attributes['state'] : '',
 				'sources' => $sources,
+				'since'   => $since,
 			)
 		);
 	}
-	return uscim_render_table( array( 'sources' => $sources ) );
+	return uscim_render_table(
+		array(
+			'sources' => $sources,
+			'since'   => $since,
+		)
+	);
 }
 
 /**
@@ -447,6 +510,7 @@ function uscim_settings_page() {
 		<p><code>[state_car_insurance_minimums]</code> <?php echo esc_html__( 'All 50 states and D.C.', 'insurance-panda-car-insurance-minimums-by-state' ); ?></p>
 		<p><code>[state_car_insurance_minimums states="TX,OK,LA" sources="yes"]</code> <?php echo esc_html__( 'Chosen states, with a link to each official source.', 'insurance-panda-car-insurance-minimums-by-state' ); ?></p>
 		<p><code>[state_car_insurance_minimum state="TX"]</code> <?php echo esc_html__( 'A card for one state.', 'insurance-panda-car-insurance-minimums-by-state' ); ?></p>
+		<p><code>[state_car_insurance_minimums since="yes"]</code> <?php echo esc_html__( 'Adds the year each state\'s current limits took effect. Works on the card too.', 'insurance-panda-car-insurance-minimums-by-state' ); ?></p>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'uscim_settings' ); ?>
 			<h2><?php echo esc_html__( 'Credit link', 'insurance-panda-car-insurance-minimums-by-state' ); ?></h2>
